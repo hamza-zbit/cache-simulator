@@ -1,0 +1,9 @@
+Implementation,Shared Input,Accesses,Hits,Misses,Hit Rate (%),Miss Rate (%)
+Matrix Multiplication (ijk),"2,560 × 2,560 matrix (N = 2,560)",122896,79240,43656,64.48,35.52
+Matrix Multiplication (ikj),"2,560 × 2,560 matrix (N = 2,560)",163840,146400,17440,89.36,10.64
+Matrix Multiplication (ijk),"2,560 × 2,560 matrix (N = 2,560)",122896,79240,43656,64.48,35.52
+Matrix Multiplication (ikj),"2,560 × 2,560 matrix (N = 2,560)",163840,146400,17440,89.36,10.64
+Matrix Multiplication (ijk),"2,560 × 2,560 matrix (N = 2,560)",122896,79240,43656,64.48,35.52
+Matrix Multiplication (ikj),"2,560 × 2,560 matrix (N = 2,560)",163840,146400,17440,89.36,10.64
+Matrix Multiplication (ijk),"2,560 × 2,560 matrix (N = 2,560)",122896,79240,43656,64.48,35.52
+Matrix Multiplication (ikj),"2,560 × 2,560 matrix (N = 2,560)",163840,146400,17440,89.36,10.64

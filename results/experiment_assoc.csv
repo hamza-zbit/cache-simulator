@@ -1,0 +1,33 @@
+parameter,value,workload,input_size,capacity_bytes,block_bytes,associativity,policy,accesses,hits,misses,hit_rate,miss_rate
+Associativity,1,Matrix Multiplication (ijk),2560,65536,32,1,LRU,122896,76561,46335,0.622974,0.377026
+Associativity,2,Matrix Multiplication (ijk),2560,65536,32,2,LRU,122896,79224,43672,0.644643,0.355357
+Associativity,4,Matrix Multiplication (ijk),2560,65536,32,4,LRU,122896,79240,43656,0.644773,0.355227
+Associativity,8,Matrix Multiplication (ijk),2560,65536,32,8,LRU,122896,79240,43656,0.644773,0.355227
+Associativity,1,Matrix Multiplication (ikj),2560,65536,32,1,LRU,163840,135150,28690,0.82489,0.17511
+Associativity,2,Matrix Multiplication (ikj),2560,65536,32,2,LRU,163840,150548,13292,0.918872,0.081128
+Associativity,4,Matrix Multiplication (ikj),2560,65536,32,4,LRU,163840,151008,12832,0.92168,0.07832
+Associativity,8,Matrix Multiplication (ikj),2560,65536,32,8,LRU,163840,151024,12816,0.921777,0.078223
+Associativity,1,Array Traversal,10000,65536,32,1,LRU,10000,7500,2500,0.75,0.25
+Associativity,2,Array Traversal,10000,65536,32,2,LRU,10000,7500,2500,0.75,0.25
+Associativity,4,Array Traversal,10000,65536,32,4,LRU,10000,7500,2500,0.75,0.25
+Associativity,8,Array Traversal,10000,65536,32,8,LRU,10000,7500,2500,0.75,0.25
+Associativity,1,Linked-List Traversal,10000,65536,32,1,LRU,10000,0,10000,0.0,1.0
+Associativity,2,Linked-List Traversal,10000,65536,32,2,LRU,10000,0,10000,0.0,1.0
+Associativity,4,Linked-List Traversal,10000,65536,32,4,LRU,10000,0,10000,0.0,1.0
+Associativity,8,Linked-List Traversal,10000,65536,32,8,LRU,10000,0,10000,0.0,1.0
+Associativity,1,BFS Adjacency Matrix,10000,65536,32,1,LRU,151272,131166,20106,0.867087,0.132913
+Associativity,2,BFS Adjacency Matrix,10000,65536,32,2,LRU,151272,134629,16643,0.88998,0.11002
+Associativity,4,BFS Adjacency Matrix,10000,65536,32,4,LRU,151272,135369,15903,0.894871,0.105129
+Associativity,8,BFS Adjacency Matrix,10000,65536,32,8,LRU,151272,135371,15901,0.894885,0.105115
+Associativity,1,BFS Adjacency List,10000,65536,32,1,LRU,100000,57471,42529,0.57471,0.42529
+Associativity,2,BFS Adjacency List,10000,65536,32,2,LRU,100000,57500,42500,0.575,0.425
+Associativity,4,BFS Adjacency List,10000,65536,32,4,LRU,100000,82499,17501,0.82499,0.17501
+Associativity,8,BFS Adjacency List,10000,65536,32,8,LRU,100000,82499,17501,0.82499,0.17501
+Associativity,1,Linear Search,10000,65536,32,1,LRU,152709,148185,4524,0.970375,0.029625
+Associativity,2,Linear Search,10000,65536,32,2,LRU,152709,146947,5762,0.962268,0.037732
+Associativity,4,Linear Search,10000,65536,32,4,LRU,152709,144488,8221,0.946166,0.053834
+Associativity,8,Linear Search,10000,65536,32,8,LRU,152709,140417,12292,0.919507,0.080493
+Associativity,1,Binary Search,10000,65536,32,1,LRU,3750,2787,963,0.7432,0.2568
+Associativity,2,Binary Search,10000,65536,32,2,LRU,3750,2820,930,0.752,0.248
+Associativity,4,Binary Search,10000,65536,32,4,LRU,3750,2821,929,0.752267,0.247733
+Associativity,8,Binary Search,10000,65536,32,8,LRU,3750,2822,928,0.752533,0.247467

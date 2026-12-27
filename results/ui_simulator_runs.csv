@@ -1,0 +1,5 @@
+workload,size,capacity_bytes,block_bytes,associativity,policy,accesses,hits,misses,hit_rate,miss_rate
+Matrix Multiplication (ijk),2560,32768,32,4,LRU,122896,79240,43656,0.644773,0.355227
+Array Traversal,50000,65536,32,2048,LRU,50000,37500,12500,0.75,0.25
+Matrix Multiplication (ikj),5120,32768,32,4,LRU,184320,161271,23049,0.874951,0.125049
+Array Traversal,10000,32768,32,4,LRU,10000,7500,2500,0.75,0.25

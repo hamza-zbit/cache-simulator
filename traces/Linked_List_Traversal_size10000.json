@@ -1,0 +1,19 @@
+{
+  "workload": "Linked-List Traversal",
+  "category": "B",
+  "input_size_n_or_v": 10000,
+  "input_description": "n / V = 10000",
+  "loop_order": "n/a",
+  "address_format": "hexadecimal byte addresses",
+  "base_addresses": {
+    "node_base": "0x20000000",
+    "node_stride_bytes": 64
+  },
+  "element_size_bytes": 4,
+  "total_generated_accesses": 10000,
+  "saved_accesses_in_file": 10000,
+  "file_truncated_to_limit": false,
+  "sampling_method": "Full exact trace from program execution. Trace length: 10,000 accesses.",
+  "random_replacement_seed": 42,
+  "generated_at": "2026-12-22 10:38:40"
+}

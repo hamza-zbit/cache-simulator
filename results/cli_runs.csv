@@ -1,0 +1,4 @@
+workload,size,capacity_bytes,block_bytes,associativity,policy,accesses,hits,misses,hit_rate,miss_rate
+Matrix Multiplication (ikj),2560,65536,32,4,LRU,163840,151008,12832,0.92168,0.07832
+Matrix Multiplication (ijk),2560,65536,32,4,LRU,122896,79240,43656,0.644773,0.355227
+Matrix Multiplication (ikj),2560,65536,32,4,LRU,163840,151008,12832,0.92168,0.07832

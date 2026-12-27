@@ -1,0 +1,19 @@
+{
+  "workload": "Linear Search",
+  "category": "B",
+  "input_size_n_or_v": 50000,
+  "input_description": "n / V = 50000",
+  "loop_order": "n/a",
+  "address_format": "hexadecimal byte addresses",
+  "base_addresses": {
+    "data_base": "0x10000000",
+    "query_seed": 12345
+  },
+  "element_size_bytes": 8,
+  "total_generated_accesses": 150109,
+  "saved_accesses_in_file": 20000,
+  "file_truncated_to_limit": true,
+  "sampling_method": "Repeated linear scans for a shared set of 300 random keys; trace capped at ~150,000 accesses. Sampled trace: 150,109 accesses.",
+  "random_replacement_seed": 42,
+  "generated_at": "2026-12-22 10:38:40"
+}

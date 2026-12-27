@@ -1,0 +1,17 @@
+comparison,shared_input_size,implementation,capacity_bytes,block_bytes,associativity,policy,accesses,hits,misses,hit_rate_pct,miss_rate_pct
+Matrix ijk vs Matrix ikj,2560,Matrix Multiplication (ijk),65536,32,4,LRU,122896,79240,43656,64.48,35.52
+Matrix ijk vs Matrix ikj,2560,Matrix Multiplication (ikj),65536,32,4,LRU,163840,151008,12832,92.17,7.83
+Matrix ijk vs Matrix ikj,5120,Matrix Multiplication (ijk),65536,32,4,LRU,138249,88260,49989,63.84,36.16
+Matrix ijk vs Matrix ikj,5120,Matrix Multiplication (ikj),65536,32,4,LRU,184320,164343,19977,89.16,10.84
+Adjacency Matrix vs Adjacency List,10000,BFS Adjacency Matrix,65536,32,4,LRU,151272,135369,15903,89.49,10.51
+Adjacency Matrix vs Adjacency List,10000,BFS Adjacency List,65536,32,4,LRU,100000,82499,17501,82.5,17.5
+Adjacency Matrix vs Adjacency List,50000,BFS Adjacency Matrix,65536,32,4,LRU,151261,130360,20901,86.18,13.82
+Adjacency Matrix vs Adjacency List,50000,BFS Adjacency List,65536,32,4,LRU,125000,75000,50000,60.0,40.0
+Array vs Linked List,10000,Array Traversal,65536,32,4,LRU,10000,7500,2500,75.0,25.0
+Array vs Linked List,10000,Linked-List Traversal,65536,32,4,LRU,10000,0,10000,0.0,100.0
+Array vs Linked List,50000,Array Traversal,65536,32,4,LRU,50000,37500,12500,75.0,25.0
+Array vs Linked List,50000,Linked-List Traversal,65536,32,4,LRU,50000,0,50000,0.0,100.0
+Linear Search vs Binary Search,10000,Linear Search,65536,32,4,LRU,152709,144488,8221,94.62,5.38
+Linear Search vs Binary Search,10000,Binary Search,65536,32,4,LRU,3750,2821,929,75.23,24.77
+Linear Search vs Binary Search,50000,Linear Search,65536,32,4,LRU,150109,112747,37362,75.11,24.89
+Linear Search vs Binary Search,50000,Binary Search,65536,32,4,LRU,4409,2812,1597,63.78,36.22

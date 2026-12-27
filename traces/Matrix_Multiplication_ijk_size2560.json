@@ -1,0 +1,20 @@
+{
+  "workload": "Matrix Multiplication (ijk)",
+  "category": "A",
+  "input_size_n_or_v": 2560,
+  "input_description": "N = 2560 (N x N matrix)",
+  "loop_order": "ijk",
+  "address_format": "hexadecimal byte addresses",
+  "base_addresses": {
+    "A": "0x10000000",
+    "B": "0x20000000",
+    "C": "0x30000000"
+  },
+  "element_size_bytes": 8,
+  "total_generated_accesses": 122896,
+  "saved_accesses_in_file": 20000,
+  "file_truncated_to_limit": true,
+  "sampling_method": "Trace sampled from real loop execution: inner k-loop runs at full density (2,560 iterations, full spatial locality preserved); outer two loops strided by 748 rows. Sampled trace: 122,896 accesses (full unsampled run would be \u2248 50,338,201,600 accesses).",
+  "random_replacement_seed": 42,
+  "generated_at": "2026-12-26 15:36:17"
+}
